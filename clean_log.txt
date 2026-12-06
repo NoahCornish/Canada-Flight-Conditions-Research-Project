@@ -12856,3 +12856,5 @@
 [2026-12-05 23:10:37 UTC] Cleaned all_metars_12_2026.csv → clean_metars_12_2026.csv — before: 650, after: 646, removed: 4
 [2026-12-06 03:54:55 UTC] Cleaned all_metars.csv → clean_metars.csv — before: 286236, after: 267971, removed: 18265
 [2026-12-06 03:54:55 UTC] Cleaned all_metars_12_2026.csv → clean_metars_12_2026.csv — before: 700, after: 696, removed: 4
+[2026-12-06 08:09:05 UTC] Cleaned all_metars.csv → clean_metars.csv — before: 286286, after: 268021, removed: 18265
+[2026-12-06 08:09:05 UTC] Cleaned all_metars_12_2026.csv → clean_metars_12_2026.csv — before: 750, after: 746, removed: 4
